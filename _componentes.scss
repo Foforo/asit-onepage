@@ -1,0 +1,22 @@
+:root{
+    --azul: #1f6f9b;
+    --celeste: #43a8d6;
+    --celeste2: #67c4d3;
+    --negro: #3f3f3f;
+    --blanco: #ffffff;
+    --grisclaro: #f2f2f2;
+}
+
+.wd-100{
+    width: 100%;
+}
+
+.fx-around{
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+}
+
+.fl-left{
+    float: left;
+}

@@ -1,0 +1,43 @@
+/* Box sizing mejorado */
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+/* Quitar márgenes por defecto de elementos comunes */
+* {
+  margin: 0;
+  padding: 0;
+}
+
+/* Evitar problemas de altura en Single Page Apps (como Astro/React) */
+html, body {
+  height: 100%;
+}
+
+/* Tipografía y suavizado */
+body {
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+/* Imágenes y media responsivas */
+img, picture, video, canvas, svg {
+  display: block;
+  max-width: 100%;
+}
+
+/* Evitar que los inputs hereden fuentes extrañas */
+input, button, textarea, select {
+  font: inherit;
+}
+
+/* Evitar saltos de línea huérfanos en títulos */
+p, h1, h2, h3, h4, h5, h6 {
+  overflow-wrap: break-word;
+}
+
+/* Crear un contexto de apilamiento para el root (útil para modales) */
+#root, #__next, #main {
+  isolation: isolate;
+}
